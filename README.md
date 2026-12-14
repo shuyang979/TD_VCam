@@ -5,42 +5,69 @@
 <h1 align="center">TD VCam</h1>
 
 <p align="center">
-  <strong>用 iPhone / 安卓手机无线控制 TouchDesigner 3D 虚拟相机 · 实时图传 · TD 内置连接窗口 · 全局 8 套主题 · 扫码免证书直连</strong><br>
-  <em>Wireless iPhone &amp; Android Virtual Camera for TouchDesigner — Built-In TD Connection Window, Connect-First Workflow, 8 Global Themes (Default: Retro Handheld), Direct QR Scan (No Certificate Needed).</em>
+  <strong>用 iPhone / iPad / 安卓手机无线控制 TouchDesigner 3D 虚拟相机 · TD 当前屏高清弹窗 · 真原点与自定义机位点 · 8 套全局主题</strong><br>
+  <em>Wireless iPhone, iPad &amp; Android Virtual Camera for TouchDesigner — Crisp Built-In TD Window on Active Monitor, True (0,0,0) Origin + Save/Return Camera Mark, 8 Global Themes (Default: Retro Handheld + Classic Red-White-Gold Famicom), Dedicated iPad Adaptation.</em>
 </p>
 
 <p align="center">
   <a href="https://github.com/shuyang979/TD_VCam/releases/latest">
-    <img src="https://img.shields.io/github/v/release/shuyang979/TD_VCam?label=Latest%20Release&color=2563eb&style=for-the-badge" alt="Latest Release">
+    <img src="https://img.shields.io/github/v/release/shuyang979/TD_VCam?label=Latest%20Release&color=9e1b2a&style=for-the-badge" alt="Latest Release">
   </a>
   <img src="https://img.shields.io/badge/TouchDesigner-2023%20%2F%202025+-1d4ed8?style=for-the-badge" alt="TouchDesigner">
-  <img src="https://img.shields.io/badge/iOS%20%26%20Android-Zero%20App%20Required-10b981?style=for-the-badge" alt="iOS & Android">
+  <img src="https://img.shields.io/badge/iPhone%20%7C%20iPad%20%7C%20Android-Zero%20App%20Required-10b981?style=for-the-badge" alt="iPhone iPad Android">
   <img src="https://img.shields.io/badge/Global%20Themes-8%20Styles-8c1d40?style=for-the-badge" alt="8 Global Themes">
 </p>
 
 ---
 
-## ✨ `v0.9.0` 核心亮点 · What’s New
+## ✨ `v0.10.0` 核心亮点 · What’s New
 
-- **🖥️ TouchDesigner 内置弹出连接窗口（免切外部浏览器）**：点击第 2 步「启动 / 打开连接页」直接通过 TD 内置 Web Render 弹出交互窗口（`1040×740`，兼容 Non-Commercial `1280px` 分辨率上限，窗口关闭自动休眠零占用；页脚亦保留「在系统浏览器打开 ↗」与 Ports 页开关）。
-- **🔒 先连接 TD、再解锁操作的清晰流程**：未连接 TouchDesigner 前自动锁定全屏手柄、侧栏参数与跟拍控制，中心仅保留清晰的「第 1 步 · 连接 TouchDesigner」主按钮；配对连通后自动解锁并进入触控全屏手柄，断连时也会优雅拦截提示重连。
-- **🎨 全局 8 套多样美学主题（默认「复古掌机 DMG」）**：主题全面覆盖主界面、侧栏、弹窗、全屏手柄与 **Needle Go**（跳转 Needle Go 自动携带当前主题，并动态同步系统浏览器栏颜色 `theme-color`），从掌机、Win98 复古桌面、格斗街机、SFC 主机到云朵软糖、极简纯黑/纯白与森野自然一应俱全。
-- **📐 全屏去顶栏 / 去状态栏指南与体验优化**：内置一键查看「隐藏浏览器顶栏与状态栏」指引，提供 iPhone Safari 隐藏地址栏/多标签栏、关闭竖屏锁定横握自动隐藏时间状态栏、以及安卓 Chrome / PWA 原生真全屏方案。
-- **🔧 延续 `v0.8.0` 底层打磨**：自动无损归零 TD 相机非零 `Pivot`（零画面偏移）、小屏 iPhone Pro / SE 与安卓横竖屏零裁切适配、扫码免装证书直连、港口冲突自动避让与三档画质无断连热切。
+- **🖥️ TD 内置连接窗口体验全面修复**：
+  - **在当前屏幕弹出**：启用 `Shift to Single Display = Keep on Display with Cursor`，点击「启动 / 打开连接页」直接在鼠标与插件所在的当前显示器居中弹出，不再跑去副屏。
+  - **1:1 原生高清锐利显示**：关闭模糊的操作系统拉伸（`DPI Scaling = Native`），并自动匹配当前授权与显示器 DPI（Commercial/Pro 支持高达 2K/4K Retina 清晰度，Non-Commercial 自动锁定 1280px 无损上限）。
+  - **外部浏览器打开个人主页 & 录屏隐私开关**：点击左下角 `E-Mons.com ↗` 直接拉起系统浏览器访问个人网站；二维码下方新增「隐藏地址」一键开关，方便录屏教程时隐去局域网地址文字。
+- **📍 真原点 `(0,0,0)` + 全新「存机位 / 回机位」（含位置与角度）**：
+  - **回原点**：真正将相机的 `tx / ty / tz / rx / ry / rz` 归零到世界原点 `(0, 0, 0)`。
+  - **存机位 / 回机位**：运镜到满意构图后点一次 **「存机位」** 记录当前精确位置与角度；之后自由游走随时一键 **「回机位」** 秒回刚才的机位（手机主界面、全屏取景、全屏手柄与 TD 参数面板四处同步可用）。
+- **🎮 「格斗街机」焕新为经典红白金「红白机」主题**：暖象牙白机身、深红按键与香槟金金属拉丝面板，与默认「复古掌机 DMG」、Win98 复古视窗、SFC 经典主机、云朵软糖、极简纯黑/纯白、森野清风共同构成 8 套全局主题。
+- **📱 完整 iPad 横竖屏专属适配 & Safari 隐藏工具栏间距修复**：
+  - 新增 `.tablet-ui` 平板响应式引擎：iPad 横屏采用下沉人体工学双摇杆握持区，iPad 竖屏采用「上方大屏取景 + 下方完整参数坞」布局（无需反复开关抽屉）。
+  - 修复 iPhone Safari 开启「隐藏工具栏」后的顶底贴边问题，并改进 `<meta name="theme-color">` 刷新机制使系统栏配色紧跟当前主题；同时在底部状态栏隐去 `127.0.0.1` 显示为 `TouchDesigner · 已回执`。
 
 ---
 
-## 🖥️ TouchDesigner 内置连接窗口 & 先连后控流程
+## 🖥️ TD 当前屏高清连接窗口 & 先连后控流程
 
 <table>
   <tr>
     <td width="52%" align="center">
-      <img src="docs/images/dashboard.png" alt="TouchDesigner Built-In Connection Window" width="100%"><br>
-      <sub><b>TD 内置弹出连接窗口</b> · 免切浏览器，单屏呈现场景状态、直连二维码与 4 位配对码</sub>
+      <img src="docs/images/dashboard.png" alt="TD Built-In High-DPI Connection Window with Hide IP Toggle" width="100%"><br>
+      <sub><b>TD 内置高清连接窗口</b> · 当前屏幕居中弹出、左下角外链直达个人网站、支持「隐藏地址」录屏隐私</sub>
     </td>
     <td width="48%" align="center">
       <img src="docs/images/connect-first.png" alt="Connect-First Gate (Default Retro Handheld Theme)" width="100%"><br>
-      <sub><b>默认「复古掌机」全局主题 & 先连 TD 锁定态</b> · 连接前锁定其他操作，杜绝误点</sub>
+      <sub><b>默认「复古掌机」全局主题 & 先连 TD 锁定态</b> · 未连接前锁定操作，配对后自动解锁</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📱 iPad 横竖屏专属适配（导播级控台布局）
+
+<table>
+  <tr>
+    <td width="38%" align="center">
+      <img src="docs/images/ipad-landscape-main.png" alt="iPad Landscape Main UI" width="100%"><br>
+      <sub><b>iPad 横屏主界面</b> · 宽屏实时监看 + 完整参数侧栏 + 存机位/回机位</sub>
+    </td>
+    <td width="38%" align="center">
+      <img src="docs/images/ipad-landscape-gp.png" alt="iPad Landscape Gamepad" width="100%"><br>
+      <sub><b>iPad 横屏全屏手柄</b> · 双摇杆下沉贴合双手拇指握持区</sub>
+    </td>
+    <td width="24%" align="center">
+      <img src="docs/images/ipad-portrait-gp.png" alt="iPad Portrait Gamepad" width="100%"><br>
+      <sub><b>iPad 竖屏全屏手柄</b> · 上控台 + 下对称大摇杆</sub>
     </td>
   </tr>
 </table>
@@ -51,38 +78,19 @@
 
 <table>
   <tr>
-    <td width="33%" align="center">
-      <img src="docs/images/theme-picker.png" alt="Global 8-Theme Picker" width="100%"><br>
-      <sub><b>一键全局主题选择器</b> · 8 套风格即时生效并同步 Needle Go</sub>
-    </td>
-    <td width="33%" align="center">
-      <img src="docs/images/theme-win98-main.png" alt="Win98 Main UI" width="100%"><br>
-      <sub><b>复古视窗（Win98）主界面</b> · 蓝灰渐变标题栏与经典 3D 浮雕边框</sub>
-    </td>
-    <td width="33%" align="center">
-      <img src="docs/images/theme-soft-main.png" alt="Soft Cloud Main UI" width="100%"><br>
-      <sub><b>云朵软糖主界面</b> · 奶油软乎乎圆润卡片与柔和马卡龙色调</sub>
-    </td>
-  </tr>
-</table>
-
-### 全屏双摇杆控台 · 8 套主题实拍
-
-<table>
-  <tr>
     <td width="50%" align="center">
       <img src="docs/images/theme-retro.png" alt="Retro Handheld DMG (Default)" width="100%"><br>
       <sub><b>1. 复古掌机 · 默认</b>（经典 DMG 暖灰外壳、橄榄点阵屏与绛红 A/B 键）</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/images/theme-win98.png" alt="Win98 Classic Desktop" width="100%"><br>
-      <sub><b>2. 复古视窗</b>（Windows 98 青绿桌面、渐变蓝标题栏与 3D 立体控件）</sub>
+      <img src="docs/images/theme-famicom.png" alt="Famicom Retro Red-White-Gold" width="100%"><br>
+      <sub><b>2. 红白机 · 全新</b>（经典红白机身、香槟金金属面板、回原点/存机位/回机位三连键）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/theme-arcade.png" alt="Fightstick Arcade" width="100%"><br>
-      <sub><b>3. 格斗街机</b>（街霸 / 拳皇三和 JLF 3D 红球摇杆、八角限位与亮面圆键）</sub>
+      <img src="docs/images/theme-win98.png" alt="Win98 Classic Desktop" width="100%"><br>
+      <sub><b>3. 复古视窗</b>（Windows 98 青绿桌面、渐变蓝标题栏与 3D 立体控件）</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/images/theme-console.png" alt="Super Console SFC" width="100%"><br>
@@ -111,62 +119,41 @@
   </tr>
 </table>
 
----
-
-## 📱 全屏去顶栏指南、陀螺仪云台 & 小屏竖屏适配
-
 <table>
   <tr>
-    <td width="40%" align="center">
-      <img src="docs/images/bar-tip.png" alt="Hide Browser Bars Guide" width="100%"><br>
-      <sub><b>内置「全屏去顶栏指南」</b> · iPhone Safari / 状态栏 / 安卓真全屏一步搞定</sub>
+    <td width="33%" align="center">
+      <img src="docs/images/theme-famicom-main.png" alt="Famicom Main UI" width="100%"><br>
+      <sub><b>红白机主界面</b> · 手机横屏安全间距优化</sub>
     </td>
-    <td width="40%" align="center">
-      <img src="docs/images/gamepad-gyro.png" alt="Gyro + Left Stick Console" width="100%"><br>
-      <sub><b>陀螺仪 + 左摇杆全屏云台</b> · 人工地平线锁定 + 右手离合垫</sub>
+    <td width="33%" align="center">
+      <img src="docs/images/theme-win98-main.png" alt="Win98 Main UI" width="100%"><br>
+      <sub><b>复古视窗（Win98）主界面</b></sub>
     </td>
-    <td width="20%" align="center">
-      <img src="docs/images/small-android-portrait.png" alt="Small-Screen Portrait Fit" width="100%"><br>
-      <sub><b>小屏竖屏适配</b></sub>
+    <td width="33%" align="center">
+      <img src="docs/images/theme-soft-main.png" alt="Soft Cloud Main UI" width="100%"><br>
+      <sub><b>云朵软糖主界面</b></sub>
     </td>
   </tr>
 </table>
 
-### 隐藏手机浏览器顶栏 & 状态栏小贴士
-- **iPhone Safari 横屏去掉顶部地址栏与多标签栏**：点击地址栏左侧的 **`≡`**（或旧版 `大小`）→ 点 **「隐藏工具栏」** 即可立刻收起顶栏；想永久隐藏第二行横向标签栏，在 iPhone 打开 **`设置 → App → Safari 浏览器 → 关闭「显示横向标签页栏」`**。
-- **iPhone 去掉左侧时间与电量状态栏**：手机开启「竖屏方向锁定」时，iOS 系统会强制在机身顶部保留时间与灵动岛状态栏。使用触控手柄或陀螺仪模式时，建议在控制中心 **关闭「竖屏方向锁定」并横握手机**——iOS 横屏下会自动隐藏系统时间状态栏；如需 0 顶栏 + 0 状态栏的真全屏体验，可在高级排查中信任本机证书后点 Safari 分享 → **「添加到主屏幕」** 启动。
-- **安卓 Chrome**：进入全屏手柄会自动调用原生真全屏（自动隐藏地址栏与系统状态栏），也可点右上角菜单 →「添加到主屏幕」。
+---
+
+## 🔒 录屏 IP 隐私说明 & 隐藏浏览器顶栏指南
+
+- **顶部出现 `192.168.x.x` 会泄露隐私吗？**
+  - **不会。** `192.168.x.x`、`10.x.x.x`、`172.16–31.x.x` 属于 RFC 1918 局域网私有地址，只在你自己的 Wi-Fi 路由器内部有效，发视频到网上**既不会泄露公网 IP 或地理位置，外网也无法访问你的电脑**。
+- **想录屏时完全隐藏顶部地址栏与 IP 胶囊怎么办？**
+  - **iPhone / iPad Safari**：点地址栏左侧 `≡` →「隐藏工具栏」，并在 `设置 → Safari → 关闭「显示横向标签页栏」`；若想彻底去掉顶部 IP 胶囊实现 0 顶栏 + 0 状态栏真全屏，可在高级排查中信任本机证书后点 Safari 分享 → **「添加到主屏幕」**，从桌面图标启动。
+  - **安卓 Chrome**：进入全屏手柄会自动进入原生真全屏（地址栏与状态栏全隐藏）。
 
 ---
 
 ## 🚀 快速上手 · Quick Start
 
-### 1. 下载插件
-前往 [Latest Release](https://github.com/shuyang979/TD_VCam/releases/latest) 下载 `TD_VCam.zip` 并解压得到 `TD_VCam.tox`。
-
-### 2. 在 TouchDesigner 中接入（按参数面板顺序 1 → 2 → 3）
-1. 将 `TD_VCam.tox` 拖入 TouchDesigner 工程（支持 **2023 / 2025+** 与 Non-Commercial）。
-2. **第 1 步 · 拖入场景节点**：
-   - 将你的 `Camera COMP` 拖入 **「相机 COMP（拖入）」**（若相机在视口旋转被不小心改了 `Pivot`，插件会自动无损归零且不偏移当前构图）。
-   - 将你的最终渲染 `TOP` 拖入 **「最终画面 TOP（拖入）」**。
-   - *留空两者则自动启用内置 3D 演示场景；也可只拖相机 COMP 配合全屏手柄零延迟操控。*
-3. **第 2 步 · 启动连接服务**：
-   - 确保手机与电脑连接同一 Wi-Fi 且 TD 时间线正在播放。
-   - 点击 **「启动 / 打开连接页」** —— 直接在 TouchDesigner 内弹出连接窗口（可在 `Ports / 端口` 页关闭「TD 内置窗口打开连接页」切回外部浏览器）。
-   - 默认开启 **「端口冲突自动避让」**；内网自用可关闭 **「需要配对码」** 体验零输入直连。
-4. **第 3 步 · 手机扫码先连接，即刻开拍**：
-   - 手机扫码直达拍摄页（**无需下载安装任何证书**；首次提示「非私人连接」时，iPhone 点「访问网站」后点一下右下角刷新 `↻`，安卓点「高级 → 继续前往」）。
-   - 未连接 TD 前页面会引导先完成连接；连接成功后自动解锁全屏手柄、实时取景、8 套全局主题与全部镜头参数。
-
----
-
-## 🎮 三种控制模式与兼容性说明
-
-| 控制模式 | 适用设备 | 说明 |
-| :--- | :--- | :--- |
-| **触控手柄（全屏）** | **所有 iPhone 与安卓手机** | 连接 TD 后自动进入全屏双摇杆控台，内置 8 套全局主题（默认复古掌机），零学习成本、低延迟 60Hz 手感 |
-| **手机陀螺仪 + 左摇杆** | **所有 iPhone 与安卓手机** | 三轴地平线防歪斜 + 右手「按住离合」随时调整握姿 + 0.5×–2× 灵敏度调节 |
-| **WebXR 空间追踪（实验）** | **iPhone（iOS 18+ 经 Needle Go，不要求激光雷达）**<br>**安卓（Chrome + ARCore）** | 追踪手机真实前后左右移动与旋转；Needle Go 默认横屏、自动继承当前全局主题且切模式不退回 Safari |
+1. 前往 [Latest Release](https://github.com/shuyang979/TD_VCam/releases/latest) 下载 `TD_VCam.zip` 解压得到 `TD_VCam.tox`，拖入 TouchDesigner（支持 **2023 / 2025+** 与 Non-Commercial）。
+2. **第 1 步 · 拖入场景节点**：拖入你的 `Camera COMP` 与最终渲染 `TOP`（留空则自动用内置演示；非零 `Pivot` 会自动无损归零）。可随时使用 **回原点 `(0,0,0)`**、**存机位** 与 **回机位**。
+3. **第 2 步 · 启动连接服务**：确保同 Wi-Fi 且时间线播放，点击 **「启动 / 打开连接页」** 即在当前屏幕高清弹出连接窗口（也可在 `Ports / 端口` 页关闭内置窗口切回外部浏览器）。
+4. **第 3 步 · 扫码连接开拍**：手机或 iPad 扫码免装证书直连，先连接 TouchDesigner 后自动解锁全屏手柄、实时取景、8 套全局主题与全部镜头参数。
 
 ---
 
