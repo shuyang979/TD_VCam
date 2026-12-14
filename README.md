@@ -1,146 +1,179 @@
-<div align="center">
-
-<img src="docs/images/cover.png" alt="TD VCam Cover" width="760" />
-
-<h1>TD VCam</h1>
-
-<p>
-  <strong>用 iPhone 或安卓手机无线控制 TouchDesigner 3D 虚拟相机</strong><br/>
-  <sub>Wireless Mobile Virtual Camera Controller for TouchDesigner · iPhone &amp; Android</sub>
+<p align="center">
+  <img src="docs/images/tdvcam-cover.png" alt="TD VCam Cover" width="540">
 </p>
 
-<p>
+<h1 align="center">TD VCam</h1>
+
+<p align="center">
+  <strong>用 iPhone / 安卓手机无线控制 TouchDesigner 3D 虚拟相机 · 实时图传 · TD 内置连接窗口 · 全局 8 套主题 · 扫码免证书直连</strong><br>
+  <em>Wireless iPhone &amp; Android Virtual Camera for TouchDesigner — Built-In TD Connection Window, Connect-First Workflow, 8 Global Themes (Default: Retro Handheld), Direct QR Scan (No Certificate Needed).</em>
+</p>
+
+<p align="center">
   <a href="https://github.com/shuyang979/TD_VCam/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v0.8.0-2563eb?style=flat-square" alt="v0.8.0" />
+    <img src="https://img.shields.io/github/v/release/shuyang979/TD_VCam?label=Latest%20Release&color=2563eb&style=for-the-badge" alt="Latest Release">
   </a>
-  <img src="https://img.shields.io/badge/TouchDesigner-2025%2B-0f172a?style=flat-square" alt="TouchDesigner 2025+" />
-  <img src="https://img.shields.io/badge/Gamepad%20Skins-8%20Themes-d90429?style=flat-square" alt="8 Gamepad Skins" />
-  <img src="https://img.shields.io/badge/Direct%20QR-No%20Cert%20Install-059669?style=flat-square" alt="Direct QR No Cert Install" />
+  <img src="https://img.shields.io/badge/TouchDesigner-2023%20%2F%202025+-1d4ed8?style=for-the-badge" alt="TouchDesigner">
+  <img src="https://img.shields.io/badge/iOS%20%26%20Android-Zero%20App%20Required-10b981?style=for-the-badge" alt="iOS & Android">
+  <img src="https://img.shields.io/badge/Global%20Themes-8%20Styles-8c1d40?style=for-the-badge" alt="8 Global Themes">
 </p>
 
-</div>
+---
+
+## ✨ `v0.9.0` 核心亮点 · What’s New
+
+- **🖥️ TouchDesigner 内置弹出连接窗口（免切外部浏览器）**：点击第 2 步「启动 / 打开连接页」直接通过 TD 内置 Web Render 弹出交互窗口（`1040×740`，兼容 Non-Commercial `1280px` 分辨率上限，窗口关闭自动休眠零占用；页脚亦保留「在系统浏览器打开 ↗」与 Ports 页开关）。
+- **🔒 先连接 TD、再解锁操作的清晰流程**：未连接 TouchDesigner 前自动锁定全屏手柄、侧栏参数与跟拍控制，中心仅保留清晰的「第 1 步 · 连接 TouchDesigner」主按钮；配对连通后自动解锁并进入触控全屏手柄，断连时也会优雅拦截提示重连。
+- **🎨 全局 8 套多样美学主题（默认「复古掌机 DMG」）**：主题全面覆盖主界面、侧栏、弹窗、全屏手柄与 **Needle Go**（跳转 Needle Go 自动携带当前主题，并动态同步系统浏览器栏颜色 `theme-color`），从掌机、Win98 复古桌面、格斗街机、SFC 主机到云朵软糖、极简纯黑/纯白与森野自然一应俱全。
+- **📐 全屏去顶栏 / 去状态栏指南与体验优化**：内置一键查看「隐藏浏览器顶栏与状态栏」指引，提供 iPhone Safari 隐藏地址栏/多标签栏、关闭竖屏锁定横握自动隐藏时间状态栏、以及安卓 Chrome / PWA 原生真全屏方案。
+- **🔧 延续 `v0.8.0` 底层打磨**：自动无损归零 TD 相机非零 `Pivot`（零画面偏移）、小屏 iPhone Pro / SE 与安卓横竖屏零裁切适配、扫码免装证书直连、港口冲突自动避让与三档画质无断连热切。
 
 ---
 
-## 界面预览 · Visual Showcase
-
-### 1. 触控即全屏 · 8 套硬件主题皮肤（全面适配 iPhone Pro / SE 与小屏安卓）
-> 选择触控模式直接全屏开拍，内置 **8 套精致硬件皮肤**——重点重做 **街霸 / 拳皇 Sanwa JLF 3D 红球头格斗摇杆台**，以及钛金钴蓝、极地白银、暗室徕卡、夜视碧绿、复古掌机、赛博紫霓、赛道碳纤；全量采用逻辑视口响应式缩放，全面适配 `568×320`、`600×360`、`664×393`（iPhone Pro Safari）、`360×640` 等各类小屏机型横竖屏。
+## 🖥️ TouchDesigner 内置连接窗口 & 先连后控流程
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-arcade.png" alt="Street Fighter / KOF Fightstick Red Ball-Top" width="100%" /><br/>
-      <sub><b>格斗街机 · 街霸/拳皇 Sanwa 红球头摇杆台</b> · Fightstick</sub>
+    <td width="52%" align="center">
+      <img src="docs/images/dashboard.png" alt="TouchDesigner Built-In Connection Window" width="100%"><br>
+      <sub><b>TD 内置弹出连接窗口</b> · 免切浏览器，单屏呈现场景状态、直连二维码与 4 位配对码</sub>
     </td>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-titanium.png" alt="Titanium Cobalt Skin" width="100%" /><br/>
-      <sub><b>钛金钴蓝（默认）</b> · Titanium Cobalt</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-retro.png" alt="Retro DMG Handheld Skin" width="100%" /><br/>
-      <sub><b>复古掌机 · 经典暖灰 DMG</b> · Retro Handheld</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-carbon.png" alt="Motorsport Carbon F1 Skin" width="100%" /><br/>
-      <sub><b>赛道碳纤 · F1 红黑碳纤维</b> · Motorsport Carbon</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-vapor.png" alt="Cyber Violet Skin" width="100%" /><br/>
-      <sub><b>赛博紫霓 · 暗夜紫晶</b> · Cyber Violet</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-glacier.png" alt="Glacier Studio Light Skin" width="100%" /><br/>
-      <sub><b>极地白银 · 日间浅色</b> · Glacier Studio</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-tactical.png" alt="Tactical Emerald Skin" width="100%" /><br/>
-      <sub><b>夜视碧绿 · 光学刻度</b> · Tactical Night</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/images/skin-cine.png" alt="Cinema Matte Monochrome Skin" width="100%" /><br/>
-      <sub><b>暗室徕卡 · 极简黑白</b> · Cinema Matte</sub>
-    </td>
-  </tr>
-</table>
-
-### 2. 扫码直连开拍（无需下载安装任何证书）
-> 电脑连接页二维码直连拍摄页并自动携带一次性局域网配对码；手机扫码后在浏览器提示点「访问网站 / 继续前往」（iPhone 点一下右下角刷新 `↻`）即可立即使用全屏手柄、三轴云台陀螺仪与实时 WebRTC 图传，零证书下载焦虑。
-
-<div align="center">
-  <img src="docs/images/dashboard.png" alt="Direct QR Desktop Connection Dashboard" width="820" />
-</div>
-
-### 3. 三轴云台陀螺仪控台 & 小屏竖屏适配
-> 「手机陀螺仪 + 左摇杆」模式配备 **实时人工地平线**、**地平线锁定（防歪斜）**、**0.5×–2× 灵敏度** 与右手 **「按住离合」垫**；小屏安卓 / iPhone SE 竖屏同样布局紧凑无裁切。
-
-<table>
-  <tr>
-    <td width="64%" align="center">
-      <img src="docs/images/gyro-deck.png" alt="3-Axis Horizon-Lock Gyro + Clutch Deck" width="100%" /><br/>
-      <sub><b>三轴云台陀螺仪控台</b> · Horizon-Lock Gyro &amp; Clutch</sub>
-    </td>
-    <td width="36%" align="center">
-      <img src="docs/images/small-android-portrait.png" alt="Small Android 360x640 Portrait Layout" width="100%" /><br/>
-      <sub><b>小屏竖屏实测（360×640）</b> · Small Portrait Fit</sub>
+    <td width="48%" align="center">
+      <img src="docs/images/connect-first.png" alt="Connect-First Gate (Default Retro Handheld Theme)" width="100%"><br>
+      <sub><b>默认「复古掌机」全局主题 & 先连 TD 锁定态</b> · 连接前锁定其他操作，杜绝误点</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## v0.8.0 核心更新 · What’s New
+## 🎨 全局 8 套主题风格（主界面 + 弹窗 + 全屏手柄 + Needle Go 同步生效）
 
-- **彻底修复 iPhone Pro / 数字系列与小屏安卓全屏手柄错位**：修复此前 `width < 720` 将 Safari 横屏（如 iPhone Pro `664×393`）误判为竖屏堆叠及 `vh/vw` 旋转错位问题，全量改用逻辑变量 `--ui-w`/`--ui-h` 与超小屏紧凑布局，全面通过 `568×320`、`600×360`、`664×393`、`360×640`、`375×667`、`844×390` 全尺寸实测。
-- **触控模式 = 直接全屏手柄**：移除令人困惑的非全屏触控页与侧栏方向键，选触控模式即直接全屏开拍，一键「开始跟随」立即运镜。
-- **自动无损修复 TD 相机 `Pivot ≠ 0` 失效问题**：在 TD 视口旋转不小心改了 `px/py/pz` 时，插件接入相机自动将当前 4×4 机位无损烘焙到 `tx/ty/tz/rx/ry/rz` 并将 Pivot 归零（0.000 mm 构图零偏移），不再因 Pivot 报错导致插件无响应。
-- **去掉强制「下载信任证书」引导墙**：桌面连接页二维码改为直连拍摄页，无需下载安装任何证书即可使用全屏手柄、陀螺仪与实时图传；可选本地证书入口仅收纳在最底部折叠的「连接设置与故障排查」中（仅当使用 iPhone Needle Go 遇拦截或想永久消除浏览器提示时才需考虑）。
-- **全屏手柄升级至 8 套皮肤 + 重做「格斗街机」**：全新街霸/拳皇风格 Sanwa JLF 3D 高光红球头摇杆、哑光防尘垫片、八角限位盘与红/白亮面微动按键；8 套皮肤涵盖钛金钴蓝、格斗街机、极地白银、暗室徕卡、夜视碧绿、复古掌机、赛博紫霓、赛道碳纤。
-- **Needle Go 默认横屏 & 界面主次精简**：Needle Go 进入默认改为横屏（充电口朝右）；主界面顶栏与侧边栏重构出「常用控制 / 进阶与工具」清晰层级，低频设置默认折叠收纳。
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="docs/images/theme-picker.png" alt="Global 8-Theme Picker" width="100%"><br>
+      <sub><b>一键全局主题选择器</b> · 8 套风格即时生效并同步 Needle Go</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="docs/images/theme-win98-main.png" alt="Win98 Main UI" width="100%"><br>
+      <sub><b>复古视窗（Win98）主界面</b> · 蓝灰渐变标题栏与经典 3D 浮雕边框</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="docs/images/theme-soft-main.png" alt="Soft Cloud Main UI" width="100%"><br>
+      <sub><b>云朵软糖主界面</b> · 奶油软乎乎圆润卡片与柔和马卡龙色调</sub>
+    </td>
+  </tr>
+</table>
+
+### 全屏双摇杆控台 · 8 套主题实拍
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-retro.png" alt="Retro Handheld DMG (Default)" width="100%"><br>
+      <sub><b>1. 复古掌机 · 默认</b>（经典 DMG 暖灰外壳、橄榄点阵屏与绛红 A/B 键）</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-win98.png" alt="Win98 Classic Desktop" width="100%"><br>
+      <sub><b>2. 复古视窗</b>（Windows 98 青绿桌面、渐变蓝标题栏与 3D 立体控件）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-arcade.png" alt="Fightstick Arcade" width="100%"><br>
+      <sub><b>3. 格斗街机</b>（街霸 / 拳皇三和 JLF 3D 红球摇杆、八角限位与亮面圆键）</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-console.png" alt="Super Console SFC" width="100%"><br>
+      <sub><b>4. 经典主机</b>（SFC / SNES 灰银机身与红黄蓝绿四色肩键）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-soft.png" alt="Soft Cloud" width="100%"><br>
+      <sub><b>5. 云朵软糖</b>（轻柔软乎乎奶油配色、果冻粉摇杆与蓬松阴影）</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-minimal-dark.png" alt="Minimal Dark" width="100%"><br>
+      <sub><b>6. 极简纯黑</b>（纯粹暗黑单色与极细描边，专注拍摄零干扰）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-minimal-light.png" alt="Minimal Light" width="100%"><br>
+      <sub><b>7. 极简纯白</b>（画廊纯白简约美学，明亮日光环境清晰易读）</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/theme-nature.png" alt="Forest Moss" width="100%"><br>
+      <sub><b>8. 森野清风</b>（松绿林木、亚麻纸感与温暖雪松木色点缀）</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 三步快速上手 · Quick Start
+## 📱 全屏去顶栏指南、陀螺仪云台 & 小屏竖屏适配
 
-### 中文步骤
-1. **下载与拖入节点**：前往 [Releases](https://github.com/shuyang979/TD_VCam/releases/latest) 下载并解压 `TD_VCam.zip`，将 `TD_VCam.tox` 拖入 TouchDesigner。
-2. **第 1 步 · 拖入场景节点**：把你的 Camera COMP 拖入 **相机 COMP（拖入）**，把最终渲染 TOP 拖入 **最终画面 TOP（拖入）**。
-   - 两个都留空时自动使用内置演示场景；只拖入相机 COMP 也可直接用全屏手柄看着电脑屏幕运镜。
-   - 若相机因视口旋转不小心改了 `Pivot`，插件会自动无损归零；连接后随时可热切换节点不掉线，迷路可随时点 **回原点**。
-3. **第 2 步 · 启动并扫码直连**：保持手机与电脑在同一 Wi-Fi、TD 时间线播放，点 **启动 / 打开连接页** 并用手机扫码。
-   - 端口被占用自动避让，扫码自动配对无需手输（无需安装任何证书；首次打开遇浏览器本地提示点「访问网站 + 刷新 `↻`」或「高级 → 继续前往」即可）；在家庭/工作室私密 Wi-Fi 下也可关闭第 2 步「需要配对码」实现 Needle Go 秒连。
+<table>
+  <tr>
+    <td width="40%" align="center">
+      <img src="docs/images/bar-tip.png" alt="Hide Browser Bars Guide" width="100%"><br>
+      <sub><b>内置「全屏去顶栏指南」</b> · iPhone Safari / 状态栏 / 安卓真全屏一步搞定</sub>
+    </td>
+    <td width="40%" align="center">
+      <img src="docs/images/gamepad-gyro.png" alt="Gyro + Left Stick Console" width="100%"><br>
+      <sub><b>陀螺仪 + 左摇杆全屏云台</b> · 人工地平线锁定 + 右手离合垫</sub>
+    </td>
+    <td width="20%" align="center">
+      <img src="docs/images/small-android-portrait.png" alt="Small-Screen Portrait Fit" width="100%"><br>
+      <sub><b>小屏竖屏适配</b></sub>
+    </td>
+  </tr>
+</table>
 
-### English Steps
-1. **Download & Load**: Download and unzip `TD_VCam.zip` from [Releases](https://github.com/shuyang979/TD_VCam/releases/latest), then drag `TD_VCam.tox` into TouchDesigner.
-2. **Step 1 · Drag Scene Nodes**: Drag your Camera COMP and final output TOP into the slots (leave both empty for demo; non-zero Camera Pivot values are automatically neutralized without shifting framing). Hot-swap nodes anytime without disconnecting.
-3. **Step 2 · Start & Direct QR Scan**: Keep both devices on the same Wi-Fi with TD timeline playing, click **Start / Open Connection**, and scan the direct HTTPS QR code — no certificate download required (port conflicts are auto-avoided and QR codes auto-pair). Touch mode launches directly into the 8-skin Fullscreen Gamepad.
+### 隐藏手机浏览器顶栏 & 状态栏小贴士
+- **iPhone Safari 横屏去掉顶部地址栏与多标签栏**：点击地址栏左侧的 **`≡`**（或旧版 `大小`）→ 点 **「隐藏工具栏」** 即可立刻收起顶栏；想永久隐藏第二行横向标签栏，在 iPhone 打开 **`设置 → App → Safari 浏览器 → 关闭「显示横向标签页栏」`**。
+- **iPhone 去掉左侧时间与电量状态栏**：手机开启「竖屏方向锁定」时，iOS 系统会强制在机身顶部保留时间与灵动岛状态栏。使用触控手柄或陀螺仪模式时，建议在控制中心 **关闭「竖屏方向锁定」并横握手机**——iOS 横屏下会自动隐藏系统时间状态栏；如需 0 顶栏 + 0 状态栏的真全屏体验，可在高级排查中信任本机证书后点 Safari 分享 → **「添加到主屏幕」** 启动。
+- **安卓 Chrome**：进入全屏手柄会自动调用原生真全屏（自动隐藏地址栏与系统状态栏），也可点右上角菜单 →「添加到主屏幕」。
 
 ---
 
-## 控制模式与设备支持 · Modes & Compatibility
+## 🚀 快速上手 · Quick Start
 
-| 模式 / Mode | 支持设备 / Devices | 说明 / Notes |
-| --- | --- | --- |
-| **触控手柄（直接全屏 · 8 套皮肤）**<br/>Fullscreen Touch Gamepad | 所有 iPhone &amp; 安卓手机<br/>All iPhones &amp; Android | 选即全屏，8 套硬件皮肤（含街霸/拳皇红摇杆格斗台）；全面适配小屏横竖屏，低延迟零发热 |
-| **三轴云台陀螺仪 + 左摇杆**<br/>Horizon-Lock Gyro + Stick | 所有支持陀螺仪的 iPhone &amp; 安卓<br/>iPhone &amp; Android w/ Gyro | 地平线锁定防歪斜 + 0.5×–2× 灵敏度 + 右手「按住离合」垫自由调握姿 |
-| **WebXR 空间追踪（实验）**<br/>WebXR 6DoF Tracking | iPhone (ARKit, iOS 18+, 经 Needle Go，**不要求激光雷达**)<br/>Android (Chrome + ARCore) | 默认横屏（充电口朝右），Needle Go 内切其他模式不跳回 Safari；无 ARCore 机型请用上方两种模式 |
+### 1. 下载插件
+前往 [Latest Release](https://github.com/shuyang979/TD_VCam/releases/latest) 下载 `TD_VCam.zip` 并解压得到 `TD_VCam.tox`。
+
+### 2. 在 TouchDesigner 中接入（按参数面板顺序 1 → 2 → 3）
+1. 将 `TD_VCam.tox` 拖入 TouchDesigner 工程（支持 **2023 / 2025+** 与 Non-Commercial）。
+2. **第 1 步 · 拖入场景节点**：
+   - 将你的 `Camera COMP` 拖入 **「相机 COMP（拖入）」**（若相机在视口旋转被不小心改了 `Pivot`，插件会自动无损归零且不偏移当前构图）。
+   - 将你的最终渲染 `TOP` 拖入 **「最终画面 TOP（拖入）」**。
+   - *留空两者则自动启用内置 3D 演示场景；也可只拖相机 COMP 配合全屏手柄零延迟操控。*
+3. **第 2 步 · 启动连接服务**：
+   - 确保手机与电脑连接同一 Wi-Fi 且 TD 时间线正在播放。
+   - 点击 **「启动 / 打开连接页」** —— 直接在 TouchDesigner 内弹出连接窗口（可在 `Ports / 端口` 页关闭「TD 内置窗口打开连接页」切回外部浏览器）。
+   - 默认开启 **「端口冲突自动避让」**；内网自用可关闭 **「需要配对码」** 体验零输入直连。
+4. **第 3 步 · 手机扫码先连接，即刻开拍**：
+   - 手机扫码直达拍摄页（**无需下载安装任何证书**；首次提示「非私人连接」时，iPhone 点「访问网站」后点一下右下角刷新 `↻`，安卓点「高级 → 继续前往」）。
+   - 未连接 TD 前页面会引导先完成连接；连接成功后自动解锁全屏手柄、实时取景、8 套全局主题与全部镜头参数。
 
 ---
 
-## 作者与授权 · Author & Licensing
+## 🎮 三种控制模式与兼容性说明
+
+| 控制模式 | 适用设备 | 说明 |
+| :--- | :--- | :--- |
+| **触控手柄（全屏）** | **所有 iPhone 与安卓手机** | 连接 TD 后自动进入全屏双摇杆控台，内置 8 套全局主题（默认复古掌机），零学习成本、低延迟 60Hz 手感 |
+| **手机陀螺仪 + 左摇杆** | **所有 iPhone 与安卓手机** | 三轴地平线防歪斜 + 右手「按住离合」随时调整握姿 + 0.5×–2× 灵敏度调节 |
+| **WebXR 空间追踪（实验）** | **iPhone（iOS 18+ 经 Needle Go，不要求激光雷达）**<br>**安卓（Chrome + ARCore）** | 追踪手机真实前后左右移动与旋转；Needle Go 默认横屏、自动继承当前全局主题且切模式不退回 Safari |
+
+---
+
+## 👤 作者与授权 · Author & Licensing
 
 <p>
-  <img src="docs/images/icon.png" alt="TD VCam Icon" width="28" align="absmiddle" />
-  &nbsp;插件制作 / Created by <strong>@会到奇迹山E-Mons</strong> · <a href="https://e-mons.com/">E-Mons.com</a>
+  <img src="docs/images/icon.png" alt="TD VCam Icon" width="44" align="left" style="margin-right: 12px;">
+  插件制作 / Created by <strong>@会到奇迹山E-Mons</strong> · <a href="https://e-mons.com/">E-Mons.com</a><br>
+  联系作者 / Contact: <a href="mailto:shuyangwu979@gmail.com">shuyangwu979@gmail.com</a> · 第三方开源许可 / Third-party license: <code>python-qrcode</code>
 </p>
-
-TD VCam 可免费下载。如需转载、再分发或咨询商用授权，请联系作者。  
-TD VCam is free to download. Contact the author about redistribution or commercial licensing.
-
-第三方许可 / Third-party notice · [python-qrcode](LICENSE-qrcode.txt)
