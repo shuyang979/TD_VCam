@@ -20,24 +20,26 @@
 
 ---
 
-## ✨ `v0.11.0` 核心亮点 · What’s New
+## ✨ `v0.12.0` 核心亮点 · What’s New
 
-- **🎥 修复 WebXR ↔ 全屏手柄互切后预览卡死 `Another signal is connected`**：
-  - 后端 `/signal` 与 `/control` 同授权连接改为无缝抢占旧半开句柄（`video.py` 同步移除冗余拦截），前端 `video.mjs` 遇竞争自动重试；退出全屏手柄或切回 WebXR/陀螺仪模式时自动秒连实时取景，不再出现英文报错卡死。
-- **🎯 单键开拍：合并「启动追踪 + 开始跟随」与「停止追踪 + 暂停跟随」**：
-  - 主界面底部控制条精简为更顺手的双键布局（**`开始跟随 / 暂停跟随`** + **`回原点`**）；冷启动点一次「开始跟随」即自动拉起当前模式追踪并无缝同步 TD 相机，再次点击暂停且保持传感器热待命（需要硬重启追踪时可在折叠栏「恢复策略与网络状态 → 重启追踪传感器」中操作）。
-- **🎨 修复 iOS Safari 切换主题后左右/顶底系统边栏残留暖灰色**：
-  - 新增同步首屏着色脚本 `theme-boot.js`、原地更新 `<meta name="theme-color">` 与 `<meta name="color-scheme">`、显式着色 `html`/`body` 与 iOS 26 Safari Liquid Glass 视口边界采样条，切到「极简纯黑」等任意主题时顶底栏/横屏左右两端立刻全色同步。
-- **🧩 精简 TouchDesigner 插件面板 & 最小化连接窗口一键弹回前台**：
-  - 移除 TD 第 1 步面板中与手机端重复的「相机回到原点 / 存机位 / 回机位」按钮（机位与原点统一由手机 / iPad 端控制，界面更清爽）。
-  - 修复将 TD 内置连接页窗口最小化到 Windows 任务栏后，再次点击「启动 / 打开连接页」无法弹回前台的问题（自动关闭最小化句柄并在下一帧居中还原到鼠标所在屏幕前台）。
+- **⚡ 修复 Needle Go 按键不灵敏 & 摇杆滑出松手卡死**：
+  - 修复 `needle-ui.mjs` 滚动手势在不可滚动弹窗和轻微手指抖动（`< 14px`）时提前拦截 `touchmove` 导致配对输入「保存并连接」需点多次才生效的问题，点按一触即发。
+  - 修复 `gamepad.mjs` 虚拟摇杆与肩键在手指滑出摇杆外圈或贴近屏幕边缘/Needle Go `…` 按钮松手时丢失 `pointerup` 导致摇杆卡在角落的问题（改为全局 `window` 指针 + 逐指 `touchend`/`touchcancel` 双重监听，松手必回中）。
+- **🎬 全新影院级「全屏预览」悬浮控台 & 按钮明确标识**：
+  - 修复进入全屏预览后底部 `回机位` 穿透重叠在顶栏上的问题，并彻底重绘为上下分离的半透明毛玻璃监看 HUD（顶部：`退出全屏 / 画面完整铺满 / 跟随状态与帧率 / 镜头设置 / 隐藏界面`；底部悬浮坞：`开始/暂停跟随 + 回原点 + 存机位 + 回机位`；并自动避让 Needle Go 右上角 `…` 菜单）。
+  - 顶部导航栏按钮明确标注为 **`全屏手柄`** 与 **`全屏预览`**（并在 `664px` 窄屏 iPhone Pro 上做了零裁切紧凑适配），避免用户混淆两个入口。
+- **🖼️ 放大取景画面、消除预览框模糊白边 & 新增隐藏浏览器边框引导**：
+  - 去除预览框上方重复的 Needle Go 横幅（整合至右侧边栏卡片），把腾出的垂直空间直接还给预览取景框。
+  - 统一全 8 套主题下的预览框为纯净 `#000000` 锐利黑边（去除柔化内发光白边与棕/灰黑边色差，与 TouchDesigner 画面自然融合）。
+  - 在扫码后的模式选择弹窗与手机浏览器首次进入全屏手柄时，加入清晰可关闭的「隐藏浏览器工具栏 / 边框」操作提示（iPhone Safari `≡ → 隐藏工具栏`、安卓 Chrome 原生真全屏）。
+- **🎨 升级 iOS Safari 切换主题顶底栏实时重绘**：
+  - 解除 `html`/`body` 的 `position: fixed; height: 100%` 限制改用全屏 `100lvh` 背景延展，并在实时切主题时通过双帧 `requestAnimationFrame` 移除重建 `<meta name="theme-color">` 与 `<meta name="color-scheme">` + 触发重绘，解决切换浅色主题（如「云朵软糖」）时 Safari 顶底栏仍残留黑条的割裂感。
 
 <details>
-<summary>查看历史版本亮点（v0.10.0）</summary>
+<summary>查看历史版本亮点（v0.11.0 / v0.10.0）</summary>
 
-- TD 内置高清连接窗口（当前屏幕居中弹出 + 1:1 Native DPI + 左下角外链直达个人网站 + 录屏「隐藏地址」开关）。
-- 真原点 `(0,0,0)` + 全新「存机位 / 回机位」（记录并一键回到自定义位置与角度）。
-- 全新红白金「红白机」主题 + 完整 iPad 横竖屏专属适配 + Safari 隐藏工具栏安全间距优化。
+- **v0.11.0**：修复 WebXR ↔ 全屏手柄互切后预览卡死 `Another signal is connected`、合并「启动追踪 + 开始跟随」为单键「开始/暂停跟随」、精简 TD 第 1 步面板重复机位按钮、修复最小化 TD 连接窗口后再次点击一键还原到前台。
+- **v0.10.0**：TD 当前屏幕 1:1 Native HiDPI 连接窗口 + 左下角外链直达个人主页 + 录屏「隐藏地址」开关；真原点 `(0,0,0)` + 自由「存机位 / 回机位」；全新红白金「红白机」主题；完整 iPad 横竖屏专属适配。
 
 </details>
 
@@ -122,6 +124,19 @@
     <td width="50%" align="center">
       <img src="docs/images/theme-nature.png" alt="Forest Moss" width="100%"><br>
       <sub><b>8. 森野清风</b>（松绿林木、亚麻纸感与温暖雪松木色点缀）</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/v12-cinema-preview.png" alt="Redesigned Cinema Fullscreen Preview HUD" width="100%"><br>
+      <sub><b>全新影院级「全屏预览」悬浮控台</b> · 上下分离毛玻璃 HUD、零重叠、自动避让 Needle Go 菜单</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/v12-soft-enlarged-main.png" alt="Enlarged Crisp Viewfinder & Explicit Full Preview Pill" width="100%"><br>
+      <sub><b>增大取景框 + 明确区分「全屏手柄 / 全屏预览」</b> · 去除重复顶条与预览框柔化白边</sub>
     </td>
   </tr>
 </table>
