@@ -20,26 +20,23 @@
 
 ---
 
-## ✨ `v0.12.0` 核心亮点 · What’s New
+## ✨ `v0.13.0` 核心亮点 · What’s New
 
-- **⚡ 修复 Needle Go 按键不灵敏 & 摇杆滑出松手卡死**：
-  - 修复 `needle-ui.mjs` 滚动手势在不可滚动弹窗和轻微手指抖动（`< 14px`）时提前拦截 `touchmove` 导致配对输入「保存并连接」需点多次才生效的问题，点按一触即发。
-  - 修复 `gamepad.mjs` 虚拟摇杆与肩键在手指滑出摇杆外圈或贴近屏幕边缘/Needle Go `…` 按钮松手时丢失 `pointerup` 导致摇杆卡在角落的问题（改为全局 `window` 指针 + 逐指 `touchend`/`touchcancel` 双重监听，松手必回中）。
-- **🎬 全新影院级「全屏预览」悬浮控台 & 按钮明确标识**：
-  - 修复进入全屏预览后底部 `回机位` 穿透重叠在顶栏上的问题，并彻底重绘为上下分离的半透明毛玻璃监看 HUD（顶部：`退出全屏 / 画面完整铺满 / 跟随状态与帧率 / 镜头设置 / 隐藏界面`；底部悬浮坞：`开始/暂停跟随 + 回原点 + 存机位 + 回机位`；并自动避让 Needle Go 右上角 `…` 菜单）。
-  - 顶部导航栏按钮明确标注为 **`全屏手柄`** 与 **`全屏预览`**（并在 `664px` 窄屏 iPhone Pro 上做了零裁切紧凑适配），避免用户混淆两个入口。
-- **🖼️ 放大取景画面、消除预览框模糊白边 & 新增隐藏浏览器边框引导**：
-  - 去除预览框上方重复的 Needle Go 横幅（整合至右侧边栏卡片），把腾出的垂直空间直接还给预览取景框。
-  - 统一全 8 套主题下的预览框为纯净 `#000000` 锐利黑边（去除柔化内发光白边与棕/灰黑边色差，与 TouchDesigner 画面自然融合）。
-  - 在扫码后的模式选择弹窗与手机浏览器首次进入全屏手柄时，加入清晰可关闭的「隐藏浏览器工具栏 / 边框」操作提示（iPhone Safari `≡ → 隐藏工具栏`、安卓 Chrome 原生真全屏）。
-- **🎨 升级 iOS Safari 切换主题顶底栏实时重绘**：
-  - 解除 `html`/`body` 的 `position: fixed; height: 100%` 限制改用全屏 `100lvh` 背景延展，并在实时切主题时通过双帧 `requestAnimationFrame` 移除重建 `<meta name="theme-color">` 与 `<meta name="color-scheme">` + 触发重绘，解决切换浅色主题（如「云朵软糖」）时 Safari 顶底栏仍残留黑条的割裂感。
+- **🛡️ TD 内置连接页升级（默认隐藏局域网地址 + 相机直扫提示 + 修复网络选择乱码）**：
+  - **修复网络下拉框乱码**：将「连接设置与故障排查 → 当前电脑网络」由易在 TouchDesigner `webrenderTOP` 下产生花屏错位的原生 `<select>` 下拉框替换为纯 HTML 网卡单选卡片，点击即切、零乱码。
+  - **默认隐藏局域网地址**：打开 TD 连接页时默认隐藏局域网 URL 保护录屏隐私，随时点「显示地址」展开。
+  - **明确系统相机扫码提示**：二维码卡片醒目提示使用 iPhone / 安卓**系统自带「相机」**直接对准扫描（勿用微信 / 支付宝扫一扫）。
+- **📐 Needle Go & 横屏手机超大取景框（高度大幅提升）**：
+  - 回收 Needle Go 顶部浪费整行宽度的 60px 大空白区——仅右侧参数栏向下避让右上角 Needle Go 原生 `…` 按钮，左侧取景区域直顶屏幕上方。
+  - 将横屏底栏优化为单行连接状态 + 单行四键操作坞（`开始/暂停跟随` + `回原点` + `存机位` + `回机位`），状态标签收纳进顶部追踪条，iPhone 横屏预览框高度增至 **`~250px`**（较此前在 Needle Go 内提升近 80%！）。
+  - 同步完成 **6 大尺寸全适配验证**（iPhone 横/竖屏、iPhone Pro 窄横屏 `664×393`、小屏安卓 `600×360`、iPad 横/竖屏），全尺寸 0 像素溢出与裁切。
 
 <details>
-<summary>查看历史版本亮点（v0.11.0 / v0.10.0）</summary>
+<summary>查看历史版本亮点（v0.12.0 / v0.11.0 / v0.10.0）</summary>
 
-- **v0.11.0**：修复 WebXR ↔ 全屏手柄互切后预览卡死 `Another signal is connected`、合并「启动追踪 + 开始跟随」为单键「开始/暂停跟随」、精简 TD 第 1 步面板重复机位按钮、修复最小化 TD 连接窗口后再次点击一键还原到前台。
-- **v0.10.0**：TD 当前屏幕 1:1 Native HiDPI 连接窗口 + 左下角外链直达个人主页 + 录屏「隐藏地址」开关；真原点 `(0,0,0)` + 自由「存机位 / 回机位」；全新红白金「红白机」主题；完整 iPad 横竖屏专属适配。
+- **v0.12.0**：修复 Needle Go 配对按键不灵敏与摇杆滑出松手卡死、全新影院级「全屏预览」悬浮控台（顶部标明「全屏预览」）、新增隐藏浏览器边框引导、去除重复顶部横幅并消除预览框柔化白边、升级 iOS Safari 切主题双帧重绘。
+- **v0.11.0**：修复 WebXR ↔ 全屏手柄互切后预览卡死 `Another signal is connected`、合并「启动追踪 + 开始跟随」为单键开关、精简 TD 面板重复机位按钮、修复最小化 TD 连接窗口后一键弹回前台。
+- **v0.10.0**：TD 当前屏幕 1:1 Native HiDPI 连接窗口 + 左下角外链直达个人主页；真原点 `(0,0,0)` + 自由「存机位 / 回机位」；全新红白金「红白机」主题；完整 iPad 横竖屏专属适配。
 
 </details>
 
@@ -50,12 +47,12 @@
 <table>
   <tr>
     <td width="52%" align="center">
-      <img src="docs/images/dashboard.png" alt="TD Built-In High-DPI Connection Window with Hide IP Toggle" width="100%"><br>
-      <sub><b>TD 内置高清连接窗口</b> · 当前屏幕居中弹出、左下角外链直达个人网站、支持「隐藏地址」录屏隐私</sub>
+      <img src="docs/images/dashboard.png" alt="TD Built-In High-DPI Connection Window with Default Hidden IP and Camera Scan Hint" width="100%"><br>
+      <sub><b>TD 内置高清连接窗口（默认隐藏地址）</b> · 系统相机直扫提示、纯 HTML 网卡切换零乱码、左下角外链直达个人网站</sub>
     </td>
     <td width="48%" align="center">
-      <img src="docs/images/connect-first.png" alt="Connect-First Gate (Default Retro Handheld Theme)" width="100%"><br>
-      <sub><b>默认「复古掌机」全局主题 & 先连 TD 锁定态</b> · 未连接前锁定操作，配对后自动解锁</sub>
+      <img src="docs/images/v13-max-preview.png" alt="Enlarged Live Viewfinder in Landscape & Needle Go" width="100%"><br>
+      <sub><b>超大取景预览布局</b> · 回收顶部空白 + 单行四键操作坞，iPhone / Needle Go 预览高度大幅提升</sub>
     </td>
   </tr>
 </table>
