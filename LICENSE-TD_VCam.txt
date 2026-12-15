@@ -1,0 +1,30 @@
+TD VCam 非商业使用许可 1.0
+插件制作：@会到奇迹山E-Mons
+
+1. 适用范围
+本许可适用于随本文件提供的 TD VCam 插件中作者有权许可的部分。非商业项目可免费安装、运行、备份和在自己的 TouchDesigner 工程中调用插件。可调整参数、连接节点及编写独立的外围控制逻辑。第三方组件仍依各自许可使用，相关声明见 LICENSES。
+
+2. 商业使用
+为获取报酬或商业利益而使用，包括客户委托、品牌宣传、付费演出、收费课程、赞助推广和直接以插件教程获利，须事先取得作者书面授权。单纯在有广告功能的平台发布个人无偿分享，不因平台本身有广告而自动视为商用。使用目的不清时，请先联系作者确认。
+
+3. 署名与社交媒体
+保留插件原有制作人、版权及许可信息。在社交媒体发布介绍、演示、评测、教学、录屏或明确展示或讲解插件操作流程的内容时，每条内容须在正文、视频简介、画面字幕或片尾至少一处清楚标注插件名称和制作人。平台支持时建议同时提供作者主页链接，不要求强制水印或指定账号标签。
+推荐署名：TD VCam 插件制作：@会到奇迹山E-Mons
+作者主页：https://e-mons.com/
+仅展示最终作品，未展示或介绍插件及其操作过程时，无需额外署名。私人练习也无需公开署名。署名不能替代商业授权。
+
+4. 禁止冒名与分发
+不得删除或替换署名、冒称自制、换壳改名、拆取核心代码或功能后作为自己的插件或产品提供。未经作者另行书面许可，不得分发、出售、出租、再许可或打包交付原插件或修改版，包括把可提取的插件随模板、资源包或工程文件交付。分享请提供官方下载链接。以上限制不适用于不含插件本体的成片和独立创作内容，也不限制依法不可排除的权利。
+
+5. 联系与版本
+商业授权、修改版合作、转发及工程交付事宜请联系作者。第三方条款和作者另行签署的书面授权在各自适用范围内优先。
+
+TD VCam Noncommercial Use License 1.0
+Created by @会到奇迹山E-Mons
+
+1. You may install, run and back up the author's plugin for noncommercial projects, integrate it in your own TD networks, configure parameters and write independent controls. Third-party components retain their own licenses. See LICENSES.
+2. Obtain prior written permission for commercial use, including client work, advertising, paid events, paid classes, sponsored promotion or direct monetization of plugin tutorials. A platform displaying ads does not by itself make an unpaid personal post commercial.
+3. Keep all original credits and notices. In each social post featuring the plugin, its interface or its workflow, include the plugin and creator in the post, description, on-screen credits or end credits. This includes tutorials, demos, reviews and screen recordings. Suggested credit: TD VCam by @会到奇迹山E-Mons. Linking to the author's site is encouraged. No watermark is required. Private practice and finished work that does not feature the plugin need no public credit. Attribution does not replace commercial permission.
+4. Do not remove credits, claim authorship, rebrand, wrap or extract the core to offer your own plugin or product. Do not redistribute, sell, rent, sublicense or bundle original or modified copies, including extractable copies inside projects and templates, without prior written permission. Share the official download link. These distribution limits do not cover finished work or independent creations without the plugin, or rights that cannot legally be excluded.
+5. Third-party terms and separately signed permissions take precedence within their scope. Contact the author for licensing, modifications and project delivery.
+https://e-mons.com/

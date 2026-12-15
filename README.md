@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/images/tdvcam-cover.png" alt="TD VCam Cover" width="540">
+  <img src="docs/images/cover.png" alt="TD VCam Cover" width="540">
 </p>
 
 <h1 align="center">TD VCam</h1>
 
 <p align="center">
   <strong>用 iPhone / iPad / 安卓手机无线控制 TouchDesigner 3D 虚拟相机 · TD 当前屏高清弹窗 · 真原点与自定义机位点 · 8 套全局主题</strong><br>
-  <em>Wireless iPhone, iPad &amp; Android Virtual Camera for TouchDesigner — Crisp Built-In TD Window on Active Monitor, True (0,0,0) Origin + Save/Return Camera Mark, 8 Global Themes (Default: Retro Handheld + Classic Red-White-Gold Famicom), Dedicated iPad Adaptation.</em>
+  <em>Wireless iPhone, iPad &amp; Android Virtual Camera for TouchDesigner — Crisp Built-In TD Window on Active Monitor, True (0,0,0) Origin + Save/Return Camera Mark, 8 Global Themes (Minimal Dark by default), Dedicated iPad Adaptation.</em>
 </p>
 
 <p align="center">
@@ -20,7 +20,17 @@
 
 ---
 
-## ✨ `v0.13.5` 手机陀螺仪控台 · Gyro controls
+## ✨ v0.13.6 · 扫码连接与极简暗色
+
+[下载 TD_VCam.zip](https://github.com/shuyang979/TD_VCam/releases/latest/download/TD_VCam.zip) · [更新记录](https://github.com/shuyang979/TD_VCam/releases/tag/v0.13.6) · [非商业免费，商用须另行授权](LICENSE-TD_VCam.txt)
+
+- **新组件默认免配对码**。只在可信局域网使用。共享网络建议先开启「需要配对码」，扫码后在手机手动输入电脑显示的 4 个小写字母。二维码不含配对码。开启后会断开原免码设备，请先结束录制。
+- **默认主题改为极简暗色**。切换主题时，网页四边、横屏安全区和浏览器颜色提示同步更新。系统状态栏和地址栏的实际颜色由浏览器决定。
+- **从旧版升级**。保存运镜并停止旧组件，拖入新版 `TD_VCam.tox`，重新指定相机与 TOP，关闭旧标签页再扫码。旧版自动保存的「复古掌机」偏好会一次性切到暗色，其他已保存的主题保持不变。重新选择后会记住你的设置。
+
+New components connect without a code on a trusted LAN. Enable **Require Pairing Code** on shared networks and enter the four letters shown on the computer. **Minimal Dark** is the new default. Page edges follow the selected theme.
+
+## 手机陀螺仪控台 · Gyro controls
 
 选中 **手机陀螺仪 + 左摇杆**，直接打开全屏控台。在顶部切换模式或在「镜头与运动 → 控制方式」中选择，都会进入同一界面。
 
@@ -105,8 +115,8 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/theme-retro.png" alt="Retro Handheld DMG (Default)" width="100%"><br>
-      <sub><b>1. 复古掌机 · 默认</b>（经典 DMG 暖灰外壳、橄榄点阵屏与绛红 A/B 键）</sub>
+      <img src="docs/images/theme-retro.png" alt="Retro Handheld DMG" width="100%"><br>
+      <sub><b>1. 复古掌机</b>（经典 DMG 暖灰外壳、橄榄点阵屏与绛红 A/B 键）</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/images/theme-famicom.png" alt="Famicom Retro Red-White-Gold" width="100%"><br>
@@ -129,14 +139,14 @@
       <sub><b>5. 云朵软糖</b>（轻柔软乎乎奶油配色、果冻粉摇杆与蓬松阴影）</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/images/theme-minimal-dark.png" alt="Minimal Dark" width="100%"><br>
-      <sub><b>6. 极简纯黑</b>（纯粹暗黑单色与极细描边，专注拍摄零干扰）</sub>
+      <img src="docs/images/theme-minimal-dark.png" alt="Minimal Dark (Default)" width="100%"><br>
+      <sub><b>6. 极简暗色 · 默认</b>（纯粹暗黑单色与极细描边，专注拍摄零干扰）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <img src="docs/images/theme-minimal-light.png" alt="Minimal Light" width="100%"><br>
-      <sub><b>7. 极简纯白</b>（画廊纯白简约美学，明亮日光环境清晰易读）</sub>
+      <sub><b>7. 极简浅色</b>（画廊纯白简约美学，明亮日光环境清晰易读）</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/images/theme-nature.png" alt="Forest Moss" width="100%"><br>
@@ -165,8 +175,8 @@
       <sub><b>单键「开始/暂停跟随」+ 回原点（复古掌机）</b> · 去除冗余追踪键，WebXR ↔ 手柄互切自动恢复取景</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/images/v11-minimal-dark-main.png" alt="Minimal Dark Main UI with Full Safari Bar Sync" width="100%"><br>
-      <sub><b>极简纯黑主界面</b> · 同步着色 iOS Safari 顶底栏与横屏左右边栏，无暖灰残留</sub>
+      <img src="docs/images/v11-minimal-dark-main.png" alt="Minimal Dark Main UI" width="100%"><br>
+      <sub><b>极简暗色主界面</b> · 网页边缘与主题同步，浏览器工具栏颜色取决于系统支持</sub>
     </td>
   </tr>
 </table>
@@ -205,11 +215,23 @@
 1. 前往 [Latest Release](https://github.com/shuyang979/TD_VCam/releases/latest) 下载 `TD_VCam.zip` 解压得到 `TD_VCam.tox`，拖入 TouchDesigner（支持 **2023 / 2025+** 与 Non-Commercial）。
 2. **拖入场景节点**。指定 `Camera COMP` 与最终渲染 `TOP`。只拖相机可使用手柄，只拖 TOP 可预览，两项留空可试用内置演示。相机应使用 SRT / XYZ 和单位缩放。插件会将兼容相机的 Pivot 归零并补偿平移。
 3. **启动连接服务**。手机与电脑连接同一个可信局域网，保持 TD 时间线播放，点击 **「启动 / 打开连接页」**。
-4. **扫码连接**。用手机或 iPad 的系统相机扫码。需要时输入电脑显示的四位配对码。选择控制方式，点「开始跟随」接手相机。
+4. **扫码连接**。用手机或 iPad 的系统相机扫码。默认免码。开启「需要配对码」后，在手机上手动输入电脑显示的 4 个小写字母。选择控制方式，点「开始跟随」接手相机。
 
 ---
 
-## 👤 作者与授权 · Author & Licensing
+## 使用许可 · License
+
+本版插件采用 [TD VCam 非商业使用许可 1.0](LICENSE-TD_VCam.txt)。非商业项目免费，商用须事先取得作者书面授权。请保留原有署名。禁止冒名、换壳或擅自分发原版和修改版。分享插件请使用[官方下载链接](https://github.com/shuyang979/TD_VCam/releases/latest)。
+
+在社交媒体发布插件教程、演示、测评、操作录屏或介绍工作流程时，请在每条内容的正文、简介、字幕或片尾至少一处注明作者。
+
+> TD VCam 插件制作：@会到奇迹山E-Mons
+
+只发布成片，且没有展示或讲解插件时，无需额外署名。署名不能替代商业授权。
+
+Free for noncommercial projects. Get prior written permission for commercial use. Keep all credits. No rebranding or unauthorized redistribution of original or modified copies. Credit **TD VCam by @会到奇迹山E-Mons** in each social post featuring the plugin or its workflow. Finished footage alone needs no public credit. [Full license](LICENSE-TD_VCam.txt) · [Contact](https://e-mons.com/)
+
+## 👤 联系作者 · Contact
 
 <p>
   <img src="docs/images/icon.png" alt="TD VCam Icon" width="44" align="left" style="margin-right: 12px;">
