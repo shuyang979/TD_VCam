@@ -8,6 +8,8 @@ Turn your phone to aim a Camera COMP, move with the left stick and watch your fi
 
 **[Download Virtual_Camera.zip · 下载插件](https://github.com/shuyang979/Virtual-Camera/releases/latest/download/Virtual_Camera.zip)**　 [Release notes · 更新记录](https://github.com/shuyang979/Virtual-Camera/releases/tag/v0.13.7)　 [License · 许可](LICENSE-Virtual-Camera.txt)
 
+[Theme gallery · 八套主题](#theme-gallery--八套主题)　 [Quick start · 快速开始](#快速开始)
+
 ![Virtual Camera by E-Mons](docs/images/cover.png)
 
 ## Phone & tablet · 手机与平板
@@ -28,6 +30,33 @@ Turn your phone to aim a Camera COMP, move with the left stick and watch your fi
 </details>
 
 Screens shown in simulated phone and tablet viewports with the built-in demo. Timing values are illustrative. 界面图来自浏览器尺寸模拟，取景使用内置演示画面，图中延迟和帧率不代表实机性能。
+
+## Theme gallery · 八套主题
+
+Tap the palette in the top bar to change themes. Compare the same **Gyro + Left Stick** layout below. Select any screenshot for the full-size image.
+
+点顶部调色盘即可切换主题。下面是同一套陀螺仪控台的八种外观，点击图片可查看原图。
+
+| **Minimal Dark · 极简暗色**<br>[![Minimal Dark gyro controls · 极简暗色陀螺仪控台](docs/images/themes/en/minimal-dark.png)](docs/images/themes/en/minimal-dark.png) | **Minimal Light · 极简浅色**<br>[![Minimal Light gyro controls · 极简浅色陀螺仪控台](docs/images/themes/en/minimal-light.png)](docs/images/themes/en/minimal-light.png) |
+| :---: | :---: |
+| **Soft Cloud · 云朵软糖**<br>[![Soft Cloud gyro controls · 云朵软糖陀螺仪控台](docs/images/themes/en/soft.png)](docs/images/themes/en/soft.png) | **Forest Moss · 森野清风**<br>[![Forest Moss gyro controls · 森野清风陀螺仪控台](docs/images/themes/en/nature.png)](docs/images/themes/en/nature.png) |
+| **Retro DMG · 复古掌机**<br>[![Retro DMG gyro controls · 复古掌机陀螺仪控台](docs/images/themes/en/retro.png)](docs/images/themes/en/retro.png) | **Famicom Retro · 红白机**<br>[![Famicom Retro gyro controls · 红白机陀螺仪控台](docs/images/themes/en/famicom.png)](docs/images/themes/en/famicom.png) |
+| **Win98 Classic · 复古视窗**<br>[![Win98 Classic gyro controls · 复古视窗陀螺仪控台](docs/images/themes/en/win98.png)](docs/images/themes/en/win98.png) | **Super Console · 经典主机**<br>[![Super Console gyro controls · 经典主机陀螺仪控台](docs/images/themes/en/console.png)](docs/images/themes/en/console.png) |
+
+<details>
+<summary>查看全部中文界面截图 · Chinese interface</summary>
+
+| **Minimal Dark · 极简暗色**<br>[![Minimal Dark gyro controls · 极简暗色陀螺仪控台](docs/images/themes/zh/minimal-dark.png)](docs/images/themes/zh/minimal-dark.png) | **Minimal Light · 极简浅色**<br>[![Minimal Light gyro controls · 极简浅色陀螺仪控台](docs/images/themes/zh/minimal-light.png)](docs/images/themes/zh/minimal-light.png) |
+| :---: | :---: |
+| **Soft Cloud · 云朵软糖**<br>[![Soft Cloud gyro controls · 云朵软糖陀螺仪控台](docs/images/themes/zh/soft.png)](docs/images/themes/zh/soft.png) | **Forest Moss · 森野清风**<br>[![Forest Moss gyro controls · 森野清风陀螺仪控台](docs/images/themes/zh/nature.png)](docs/images/themes/zh/nature.png) |
+| **Retro DMG · 复古掌机**<br>[![Retro DMG gyro controls · 复古掌机陀螺仪控台](docs/images/themes/zh/retro.png)](docs/images/themes/zh/retro.png) | **Famicom Retro · 红白机**<br>[![Famicom Retro gyro controls · 红白机陀螺仪控台](docs/images/themes/zh/famicom.png)](docs/images/themes/zh/famicom.png) |
+| **Win98 Classic · 复古视窗**<br>[![Win98 Classic gyro controls · 复古视窗陀螺仪控台](docs/images/themes/zh/win98.png)](docs/images/themes/zh/win98.png) | **Super Console · 经典主机**<br>[![Super Console gyro controls · 经典主机陀螺仪控台](docs/images/themes/zh/console.png)](docs/images/themes/zh/console.png) |
+
+</details>
+
+Captured directly from the plugin in a 915 × 412 browser viewport at 2× resolution. The connection and sensor input were simulated. Latency readings are illustrative.
+
+以上均为插件真实网页界面截图，采用 915 × 412 横屏视口、2 倍像素密度。连接及传感器数据为模拟输入，图中延迟不代表真机表现。
 
 ## 快速开始
 
